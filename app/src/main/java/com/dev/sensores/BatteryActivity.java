@@ -70,6 +70,8 @@ public class BatteryActivity extends AppCompatActivity {
         btnDeleteData.setOnClickListener(v -> deleteData());
     }
 
+
+
     @Override
     protected void onResume() {
         super.onResume();
