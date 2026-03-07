@@ -25,6 +25,7 @@ public class MainActivity extends AppCompatActivity {
 
         Button btnAccelerometer = findViewById(R.id.btn_accelerometer);
         Button btnBattery = findViewById(R.id.btn_battery);
+        Button btnBatteryLevel = findViewById(R.id.btn_battery_level);
 
         btnAccelerometer.setOnClickListener(v -> {
             Intent intent = new Intent(MainActivity.this, AccelerometerActivity.class);
@@ -33,6 +34,11 @@ public class MainActivity extends AppCompatActivity {
 
         btnBattery.setOnClickListener(v -> {
             Intent intent = new Intent(MainActivity.this, BatteryActivity.class);
+            startActivity(intent);
+        });
+
+        btnBatteryLevel.setOnClickListener(v -> {
+            Intent intent = new Intent(MainActivity.this, BatteryLevelActivity.class);
             startActivity(intent);
         });
     }
