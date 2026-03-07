@@ -5,7 +5,6 @@ import static androidx.core.content.ContextCompat.registerReceiver;
 import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
-import android.content.IntentFilter;
 import android.os.BatteryManager;
 import android.os.Bundle;
 import android.widget.TextView;
@@ -13,7 +12,7 @@ import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 
-public class BatteryLevel extends AppCompatActivity {
+public class BatteryLevelActivity extends AppCompatActivity {
 
     private TextView txtBatteryLevel;
 
