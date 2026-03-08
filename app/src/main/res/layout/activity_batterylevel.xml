@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:gravity="center"
@@ -12,9 +13,27 @@
         android:text="Nivel de batería"
         android:textSize="24sp" />
 
-<!--    <Button
-        android:id="@+id/btn_get_battery_level"
+    <Button
+        android:id="@+id/btn_save_battery_level_data"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Obtener nivel de batería" />-->
+        android:text="Guardar data" />
+
+    <Button
+        android:id="@+id/btn_delete_battery_level_data"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Borrar data" />
+
+    <ListView
+        android:id="@+id/list_battery_level_data"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="1" />
+
+    <!--    <Button
+            android:id="@+id/btn_get_battery_level"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Obtener nivel de batería" />-->
 </LinearLayout>
